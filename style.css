@@ -1,0 +1,311 @@
+/* Global Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(160deg, #c5c0f8, #e9e7fd, #d5d5d5); /* futuristic dark AI background */
+    color: #f0f0f0;
+    overflow-x: hidden; /* normal vertical scroll allowed */
+}
+
+/* Top Banner */
+.top-banner {
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    color: white;
+    text-align: center;
+    padding: 15px 20px;
+    font-weight: 700;
+    font-size: 1.3em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 3px solid #00aaff;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.top-banner i {
+    font-size: 1.6em;
+}
+
+/* Main Container */
+.container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 40px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* Boxes with AI-Style Design */
+.box {
+    background: linear-gradient(145deg, #1f1c2c, #928dab); /* AI-tech color */
+    border-radius: 20px;
+    padding: 30px;
+    flex: 1 1 380px;
+    min-width: 320px;
+    text-align: center;
+    color: #ffffff;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2), 0 0 40px rgba(255, 0, 255, 0.1);
+    transition: transform 0.4s, box-shadow 0.4s;
+    position: relative;
+}
+
+.box:hover {
+    transform: translateY(-8px) scale(1);
+    box-shadow: 0 0 15px #d6ffff, 0 0 20px #ffc9ff, 0 0 25px #e5cdfd;
+}
+
+/* Box Headers */
+.box h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #00ffff;
+    font-size: 1.7em;
+    text-shadow: 0 0 8px #00ffff, 0 0 15px #7f00ff;
+}
+
+/* Camera Section */
+.person-container {
+    position: relative;
+    width: 100%;
+    margin-bottom: 20px;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #00ffff inset;
+    height: 450px;
+    background-color: #111;
+}
+
+#video, #capturedImage {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Buttons - AI Neon Style */
+button {
+    padding: 12px 28px;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-shadow: 0 0 5px #00ffff;
+}
+
+#captureButton {
+    background: linear-gradient(45deg, #6c63ff, #ff63c4);
+    box-shadow: 0 0 15px #6c63ff, 0 0 30px #ff63c4;
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    margin: 0;
+}
+
+#captureButton:hover {
+    transform: translateX(-50%) scale(1.1);
+    box-shadow: 0 0 30px #c9c6ff, 0 0 60px #ff63c4;
+}
+
+#shirtForm button {
+    background: linear-gradient(45deg, #ff7e5f, #feb47b);
+    box-shadow: 0 0 15px #ff7e5f, 0 0 30px #feb47b;
+}
+
+#shirtForm button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #ff7e5f, 0 0 60px #feb47b;
+}
+
+#wearShirtButton {
+    background: linear-gradient(45deg, #00b894, #00ffdc);
+    box-shadow: 0 0 15px #00b894, 0 0 30px #00ffdc;
+}
+
+#wearShirtButton:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #00b894, 0 0 60px #00ffdc;
+}
+
+/* Shirt Image Container */
+#shirtImageContainer img {
+    max-width: 80%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #00ffff;
+}
+
+/* Person Wearing Shirt */
+#wearShirtContainer {
+    width: 100%;
+    height: 450px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #00ffff inset;
+    background-color: #111;
+}
+
+/* Sign-in Container */
+.signin-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    padding: 40px 20px;
+}
+
+.signin-box {
+    background: linear-gradient(145deg, #1f1c2c, #928dab);
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    color: #ffffff;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2), 0 0 40px rgba(255, 0, 255, 0.1);
+}
+
+.signin-box h2 {
+    margin-top: 0;
+    margin-bottom: 30px;
+    color: #00ffff;
+    font-size: 2em;
+    text-shadow: 0 0 8px #00ffff, 0 0 15px #7f00ff;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #00ffff;
+    font-weight: 600;
+    text-shadow: 0 0 5px #00ffff;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #00ffff;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    font-size: 1em;
+    transition: all 0.3s;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #ff63c4;
+    box-shadow: 0 0 15px #ff63c4;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.form-group input::placeholder {
+    color: #cccccc;
+}
+
+/* Sign-in Button */
+#signinButton {
+    background: linear-gradient(45deg, #318730, #14020d);
+    box-shadow: 0 0 15px #52953a, 0 0 30px #ff63c4;
+    padding: 14px 32px;
+    font-size: 1.1em;
+    width: 100%;
+    margin-top: 10px;
+}
+
+#signinButton:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px #010e03, 0 0 60px #ff63c4;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #shirtForm label, 
+    #shirtForm input, 
+    #shirtForm button {
+        width: 100%;
+    }
+    
+    /* Mobile styling for capture button */
+    #captureButton {
+        position: relative;
+        right: auto;
+        top: auto;
+        transform: none;
+        margin: 15px auto;
+        display: block;
+        width: 80%;
+        max-width: 200px;
+    }
+    
+    #captureButton:hover {
+        transform: scale(1.1);
+    }
+
+    /* Mobile styling for sign-in */
+    .signin-box {
+        padding: 30px 20px;
+        margin: 20px;
+    }
+
+    .signin-box h2 {
+        font-size: 1.8em;
+    }
+}
+
+.logout-btn {
+    margin-left: auto;
+    padding: 8px 16px;
+    background: linear-gradient(45deg, #ff4b2b, #ff416c);
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #ff4b2b, 0 0 40px #ff416c;
+}
+
+.logout-btn {
+    margin-left: auto;
+    padding: 8px 16px;
+    background: linear-gradient(45deg, #ff4b2b, #ff416c);
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: none; /* hidden until login */
+}
+.logout-btn.show {
+    display: inline-block;
+}
+.logout-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #ff4b2b, 0 0 40px #ff416c;
+}
